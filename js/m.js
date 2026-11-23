@@ -5,7 +5,7 @@
    suma contadores; nada identifica a nadie. */
 (function () {
   var M = 'https://nihongo-sensei-metricas.nihongosenseiapp.deno.net/m';
-  var CANALES = ['instagram', 'reddit', 'discord', 'clase', 'web', 'meta-es', 'meta-en', 'bf_es_mx', 'bf_en'];
+  var CANALES = ['instagram', 'reddit', 'discord', 'clase', 'web', 'meta-es', 'meta-en', 'bf_es_mx', 'bf_en', 'kira'];
   // (20-nov) las campañas de pago con su fila propia: si utm_campaign está en la lista, cuenta como campaña
   // (bf_es_mx, bf_en: Black Friday en Instagram) y no se mezcla con el instagram orgánico.
   var CAMPANAS = ['bf_es_mx', 'bf_en'];
