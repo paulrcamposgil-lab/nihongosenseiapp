@@ -31,7 +31,7 @@
   var c = 'directo';
   try {
     var q = new URLSearchParams(location.search).get('c');
-    if (q && /^[a-z0-9-]{1,40}$/i.test(q)) c = q.toLowerCase();
+    if (q && /^[a-z0-9_-]{1,40}$/i.test(q)) c = q.toLowerCase();
   } catch (e) {}
   function sistema() {
     try {
