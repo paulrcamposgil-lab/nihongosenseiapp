@@ -3,6 +3,13 @@
     "minna": false,
     "genki": false
   },
+  "codigos": {
+    "KIRA": {
+      "desde": "2026-11-26T00:00+01:00",
+      "hasta": null,
+      "escuela": "Kira-Teachings"
+    }
+  },
   "avisos": [
     {
       "id": "bf26_a",
