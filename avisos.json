@@ -112,6 +112,108 @@
         "en": "Today only, Monday 30th"
       },
       "accion": "comprar_vida"
+    },
+    {
+      "id": "genki26_lanz_a",
+      "app": "genki",
+      "para": "sin_dojo",
+      "desde": "2026-11-28T00:00+01:00",
+      "hasta": "2026-12-25T23:59+01:00",
+      "estilo": "oferta",
+      "etiqueta": {
+        "es": "Oferta de lanzamiento",
+        "en": "Launch offer"
+      },
+      "grande": {
+        "es": "50% OFF",
+        "en": "50% OFF"
+      },
+      "titulo": {
+        "es": "Dojo de práctica",
+        "en": "Practice Dojo"
+      },
+      "texto": {
+        "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Un solo pago, para siempre.",
+        "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Pay once, forever."
+      },
+      "descuento": 50,
+      "boton": {
+        "es": "Lo quiero",
+        "en": "I want it"
+      },
+      "fin": {
+        "es": "Hasta el 28 de diciembre",
+        "en": "Until December 28"
+      },
+      "accion": "comprar_vida"
+    },
+    {
+      "id": "genki26_lanz_b",
+      "app": "genki",
+      "para": "sin_dojo",
+      "desde": "2026-12-26T00:00+01:00",
+      "hasta": "2026-12-27T23:59+01:00",
+      "estilo": "oferta",
+      "etiqueta": {
+        "es": "Quedan pocos días",
+        "en": "Only a few days left"
+      },
+      "grande": {
+        "es": "50% OFF",
+        "en": "50% OFF"
+      },
+      "titulo": {
+        "es": "Dojo de práctica",
+        "en": "Practice Dojo"
+      },
+      "texto": {
+        "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Un solo pago, para siempre.",
+        "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Pay once, forever."
+      },
+      "descuento": 50,
+      "boton": {
+        "es": "Lo quiero",
+        "en": "I want it"
+      },
+      "fin": {
+        "es": "Termina el 28 de diciembre",
+        "en": "Ends December 28"
+      },
+      "accion": "comprar_vida"
+    },
+    {
+      "id": "genki26_lanz_c",
+      "app": "genki",
+      "para": "sin_dojo",
+      "desde": "2026-12-28T00:00+01:00",
+      "hasta": "2026-12-28T23:59+01:00",
+      "estilo": "oferta",
+      "etiqueta": {
+        "es": "Último día",
+        "en": "Last day"
+      },
+      "grande": {
+        "es": "50% OFF",
+        "en": "50% OFF"
+      },
+      "titulo": {
+        "es": "Dojo de práctica",
+        "en": "Practice Dojo"
+      },
+      "texto": {
+        "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Mañana vuelve a su precio.",
+        "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Tomorrow it goes back to full price."
+      },
+      "descuento": 50,
+      "boton": {
+        "es": "Lo quiero",
+        "en": "I want it"
+      },
+      "fin": {
+        "es": "Solo hoy",
+        "en": "Today only"
+      },
+      "accion": "comprar_vida"
     }
   ]
 }
