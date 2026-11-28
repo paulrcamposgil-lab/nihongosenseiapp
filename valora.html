@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nihongo Sensei</title>
+<!-- (28-nov) LA CAJA «VALORA» DE HOY (avisos.json) ABRE ESTO: cada uno, a escribir su reseña en SU tienda.
+     ?a=genki → Genki; sin nada → Minna. Sin el sistema claro, los dos enlaces. -->
+<style>
+  :root { --fondo: #FBF4F6; --tinta: #3A2A30; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fondo: #1E1719; --tinta: #F3E6EA; } }
+  html, body { margin: 0; height: 100%; background: var(--fondo); color: var(--tinta);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .caja { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 0 16px; text-align: center; }
+  .caja img { width: 240px; max-width: 100%; height: auto; }
+  .caja a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="caja">
+  <img src="img/valora-perritos.webp" alt="">
+  <p id="enlaces"></p>
+</div>
+<script>
+(function () {
+  var APPS = {
+    minna: { ios: 'https://apps.apple.com/app/id6789333985?action=write-review', and: 'https://play.google.com/store/apps/details?id=com.nihongonosensei.app&showAllReviews=true' },
+    genki: { ios: 'https://apps.apple.com/app/id6833520626?action=write-review', and: 'https://play.google.com/store/apps/details?id=com.nihongonosensei.genki&showAllReviews=true' }
+  };
+  var a = 'minna';
+  try { if (new URLSearchParams(location.search).get('a') === 'genki') a = 'genki'; } catch (e) {}
+  var U = APPS[a];
+  function sistema() {
+    try {
+      var p = navigator.userAgentData && navigator.userAgentData.platform;
+      if (p) { if (/android/i.test(p)) return 'android'; if (/ios|iphone|ipad/i.test(p)) return 'ios'; }
+    } catch (e) {}
+    var ua = navigator.userAgent || '';
+    if (/Android/i.test(ua)) return 'android';
+    if (/iPad|iPhone|iPod/.test(ua)) return 'ios';
+    if (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) return 'ios';
+    return null;
+  }
+  var so = sistema();
+  if (so === 'ios') return location.replace(U.ios);
+  if (so === 'android') return location.replace(U.and);
+  document.getElementById('enlaces').innerHTML = '<a href="' + U.ios + '">App Store</a> · <a href="' + U.and + '">Google Play</a>';
+})();
+</script>
+</body>
+</html>
