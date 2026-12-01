@@ -218,7 +218,7 @@
     {
       "id": "valora26_minna",
       "app": "minna",
-      "para": "con_dojo",
+      "para": "todos",
       "desde": "2026-12-01T00:00+01:00",
       "hasta": "2026-12-14T23:59+01:00",
       "estilo": "oferta",
@@ -240,32 +240,6 @@
         "en": "Rate the app"
       },
       "accion": "url:https://nihongosenseiapp.com/valora.html"
-    },
-    {
-      "id": "valora26_genki",
-      "app": "genki",
-      "para": "con_dojo",
-      "desde": "2026-12-01T00:00+01:00",
-      "hasta": "2026-12-14T23:59+01:00",
-      "estilo": "oferta",
-      "imagen": "https://nihongosenseiapp.com/img/valora-perritos.webp",
-      "etiqueta": {
-        "es": "Un favor",
-        "en": "A small favor"
-      },
-      "titulo": {
-        "es": "¿Nos echas una pata?",
-        "en": "Lend us a paw?"
-      },
-      "texto": {
-        "es": "Goma y Hachi te lo piden con la patita: deja tu opinión en la tienda. Son 30 segundos y ayuda a otros alumnos a encontrarnos.",
-        "en": "Goma and Hachi are asking nicely: leave your review in the store. It takes 30 seconds and helps other learners find us."
-      },
-      "boton": {
-        "es": "Valorar la app",
-        "en": "Rate the app"
-      },
-      "accion": "url:https://nihongosenseiapp.com/valora.html?a=genki"
     }
   ]
 }
