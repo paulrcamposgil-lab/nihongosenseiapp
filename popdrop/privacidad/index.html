@@ -19,8 +19,10 @@
     <h2>Lo que guarda la app en tu móvil</h2>
     <p>Tu récord, tu top 10 personal, tus últimas iniciales, el número de partidas, la skin elegida y si el sonido está activado se guardan solo en tu dispositivo. No hay cuentas. Si borras la app, se borra todo.</p>
     <h2>El ranking mundial (solo si tú lo eliges)</h2>
-    <p>Si decides guardar una puntuación en el ranking mundial, se envían a nuestro servidor <strong>tres iniciales que eliges tú, la puntuación, la plataforma (iOS, Android o web) y la hora</strong>. Nada más: ni tu nombre, ni tu correo, ni ningún identificador del dispositivo. Esos datos no se vinculan a ti ni se usan para rastrearte. Se conservan las 100 mejores puntuaciones; las demás se borran solas.</p>
-    <p>Para evitar abusos, el servidor usa tu dirección IP para limitar los envíos por minuto. Esa IP no se asocia a tu puntuación y se borra automáticamente en dos minutos. El servidor está alojado en Deno Deploy.</p>
+    <p>Si decides guardar una puntuación en el ranking mundial, se envían a nuestro servidor <strong>tres iniciales que eliges tú, la puntuación, la plataforma (iOS, Android o web) y la hora</strong>. Nada más: ni tu nombre, ni tu correo, ni ningún identificador del dispositivo. Esos datos no se vinculan a ti ni se usan para rastrearte. Se conservan las 100 mejores puntuaciones; las demás se borran solas. Otros jugadores ven tus iniciales y tu puntuación en el ranking.</p>
+    <p>Para evitar abusos, el servidor usa tu dirección IP para limitar los envíos por minuto. Esa IP no se asocia a tu puntuación y se borra automáticamente en dos minutos. El servidor está alojado en Deno Deploy, que como cualquier proveedor puede guardar registros técnicos de las conexiones según su propia política de privacidad.</p>
+    <h2>Denunciar una entrada</h2>
+    <p>Si mantienes pulsada una fila del ranking mundial y la denuncias, se envía solo el identificador de esa entrada. La entrada se oculta del ranking al instante y se guarda (iniciales, puntuación, plataforma, hora y momento de la denuncia) para que la revisemos y decidamos si vuelve o se borra. No se guarda quién la denunció.</p>
     <h2>Lo que no hay</h2>
     <p>No hay anuncios, ni estadísticas de uso, ni rastreo, ni herramientas de terceros que recojan datos. El juego funciona sin conexión; solo el ranking mundial necesita internet.</p>
     <h2>Contacto</h2>
@@ -36,8 +38,10 @@
     <h2>What the app stores on your phone</h2>
     <p>Your best score, your personal top 10, your last initials, the number of games, the chosen skin and whether sound is on are stored only on your device. There are no accounts. Deleting the app deletes everything.</p>
     <h2>The world leaderboard (only if you choose to)</h2>
-    <p>If you choose to save a score to the world leaderboard, our server receives <strong>three initials you pick, the score, the platform (iOS, Android or web) and the time</strong>. Nothing else: not your name, not your email, not any device identifier. This data is not linked to you and is not used to track you. The top 100 scores are kept; the rest are deleted automatically.</p>
-    <p>To prevent abuse, the server uses your IP address to limit submissions per minute. That IP is not associated with your score and is deleted automatically within two minutes. The server is hosted on Deno Deploy.</p>
+    <p>If you choose to save a score to the world leaderboard, our server receives <strong>three initials you pick, the score, the platform (iOS, Android or web) and the time</strong>. Nothing else: not your name, not your email, not any device identifier. This data is not linked to you and is not used to track you. The top 100 scores are kept; the rest are deleted automatically. Other players see your initials and score on the leaderboard.</p>
+    <p>To prevent abuse, the server uses your IP address to limit submissions per minute. That IP is not associated with your score and is deleted automatically within two minutes. The server is hosted on Deno Deploy, which, like any provider, may keep technical connection logs under its own privacy policy.</p>
+    <h2>Reporting an entry</h2>
+    <p>If you long-press a row of the world leaderboard and report it, only that entry’s identifier is sent. The entry is hidden from the leaderboard at once and kept (initials, score, platform, time and when it was reported) so we can review it and decide whether it returns or is deleted. Who reported it is not stored.</p>
     <h2>What there isn’t</h2>
     <p>No ads, no usage analytics, no tracking and no third-party tools that collect data. The game works offline; only the world leaderboard needs an internet connection.</p>
     <h2>Contact</h2>
