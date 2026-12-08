@@ -73,8 +73,32 @@ h3{margin:1.6em 0 .6em;font-size:1.15rem}
 .lang a[aria-current]{color:var(--pl)}
 .bil{display:grid;gap:2.4em}
 .bil ul{padding-left:1.1em}
+.ej .quien{display:block;font-size:.74rem;font-weight:700;color:var(--pl);letter-spacing:.04em}
+.nota{background:var(--card2);border-radius:12px;padding:.75em 1em;font-size:.92rem}
+.tabla-w{overflow-x:auto;margin:0 0 1.1em}
+.tabla{border-collapse:collapse;font-size:.88rem;background:var(--card);border:1px solid var(--b);min-width:100%}
+.tabla th,.tabla td{padding:.45em .7em;border:1px solid var(--b);text-align:left;color:var(--t1)}
+.tabla th{font-size:.76rem;color:var(--t3);font-weight:700}
 @media(max-width:520px){.voc th.s,.voc td.s{font-size:.88rem}.voc th,.voc td{padding:.55em .55em}}
+.voc .vcl{display:inline-block;margin-top:.25em;font-size:.68rem;font-weight:700;letter-spacing:.03em;color:var(--pl);border:1px solid var(--b);border-radius:999px;padding:.05em .55em}
+.libros{display:inline-flex;align-items:center;gap:4px}.libros .sep{color:var(--t3);font-size:.78rem}
+.nav-lec[aria-current]{border-color:var(--pl);color:var(--pl)}
+.gk-cab{display:flex;align-items:center;gap:16px;margin:0 0 1em}.gk-cab img{border-radius:16px;flex-shrink:0}.gk-cab h1{margin:0}.gk-cab .sub{margin:.2em 0 0}
+.gk-bts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 1.2em}
+.piezas{list-style:none;margin:1em 0 0;padding:0;display:grid;gap:10px}
+.piezas li{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:.75em 1em;color:var(--t2)}.piezas b{display:block;color:var(--t1)}
+.pjs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:1em}
+.pjs .pj{margin:0;background:var(--card);border:1px solid var(--b);border-radius:14px;padding:.9em;text-align:center}
+.pjs .pj img{width:96px;height:96px}.pjs figcaption b{display:block;color:var(--t1)}.pjs figcaption span{font-size:.86rem;color:var(--t2)}
 </style>
+<style>.logo-name { font-size:1.3rem; font-weight:700; color:var(--t1); line-height:1.2; letter-spacing:-0.015em; }
+.ed-minna .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#B02D3A}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-minna .logo-ed{color:#E58E97}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-minna .logo-ed, :root[data-appearance$="-dark"] .ed-minna .logo-ed, :root[data-appearance="kaiju"] .ed-minna .logo-ed, :root[data-appearance="yugen"] .ed-minna .logo-ed{color:#E58E97}
+.ed-genki .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#1C2C54}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-genki .logo-ed{color:#8FA3D9}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-genki .logo-ed, :root[data-appearance$="-dark"] .ed-genki .logo-ed, :root[data-appearance="kaiju"] .ed-genki .logo-ed, :root[data-appearance="yugen"] .ed-genki .logo-ed{color:#8FA3D9}
+.mark .logo-name{text-align:left}.mark .ic-ed{width:28px;height:28px;border-radius:7px;display:block;flex-shrink:0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://nihongosenseiapp.com/"}, {"@type": "ListItem", "position": 2, "name": "Minna no Nihongo", "item": "https://nihongosenseiapp.com/minna-no-nihongo/"}, {"@type": "ListItem", "position": 3, "name": "Lección 37", "item": "https://nihongosenseiapp.com/minna-no-nihongo/leccion-37/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Minna no Nihongo lección 37: vocabulario y gramática", "description": "ほめます homemasu, しかります shikarimasu, しょうたいします shoutai shimasu… Las 54 palabras de la lección 37 de Minna no Nihongo con audio, significado y una frase de ejemplo, y su gramática (La pasiva — 〜れます・〜られます) con ejemplos.", "url": "https://nihongosenseiapp.com/minna-no-nihongo/leccion-37/", "inLanguage": "es", "image": "https://nihongosenseiapp.com/img/og/leccion-37.png", "learningResourceType": ["vocabulary list", "grammar"], "educationalLevel": "JLPT N4", "teaches": ["Vocabulario · Lección 37", "La pasiva — 〜れます・〜られます"], "provider": {"@type": "Organization", "name": "Nihongo Sensei", "url": "https://nihongosenseiapp.com/"}}</script>
 </head>
@@ -82,10 +106,9 @@ h3{margin:1.6em 0 .6em;font-size:1.15rem}
 <header>
   <div class="wrap hrow">
     <a class="mark" href="/" aria-label="Nihongo Sensei">
-      <span class="tree" aria-hidden="true"><i class="ic-s"></i><i class="ic-a"></i><i class="ic-f"></i><i class="ic-k"></i><i class="ic-y"></i></span>
-      <span class="name">Nihongo Sensei</span>
+      <span class="tree" aria-hidden="true"><i class="ic-s"></i><i class="ic-a"></i><i class="ic-f"></i><i class="ic-k"></i><i class="ic-y"></i></span><div class="logo-name ed-minna">Nihongo Sensei<span class="logo-ed">MINNA</span></div>
     </a>
-    <div class="tools"><a class="nav-lec" href="/minna-no-nihongo/">Lecciones</a><nav class="lang" aria-label="Language">
+    <div class="tools"><nav class="libros" aria-label="Libros"><a class="nav-lec" href="/minna-no-nihongo/" aria-current="true">Minna</a><span class="sep" aria-hidden="true">|</span><a class="nav-lec" href="/genki/">Genki</a></nav><nav class="lang" aria-label="Language">
       <a href="/minna-no-nihongo/leccion-37/" hreflang="es" aria-current="page" onclick="try{localStorage.setItem('ns-lang','es')}catch(e){}">ES</a>
       <a href="/en/minna-no-nihongo/lesson-37/" hreflang="en" onclick="try{localStorage.setItem('ns-lang','en')}catch(e){}">EN</a>
     </nav></div>
@@ -209,8 +232,8 @@ h3{margin:1.6em 0 .6em;font-size:1.15rem}
 <h2>Gramática</h2>
 <p>Los patrones de la lección 37 y sus ejemplos, como los explica la app.</p>
 <h3>La pasiva — 〜れます・〜られます</h3>
-<ul class="pat"><li><span class="f" lang="ja">い-row → あ-row ＋ れます: ふみます → ふまれます · しかります → しかられます</span><span class="d">Pasiva, grupo I</span></li><li><span class="f" lang="ja">ます → られます: ほめます → ほめられます</span><span class="d">Pasiva, grupo II</span></li><li><span class="f" lang="ja">します → されます · きます → こられます</span><span class="d">Pasiva, grupo III</span></li><li><span class="f" lang="ja">わたしは N1 に ＋ passive</span><span class="d">Me lo hicieron a mí</span></li><li><span class="f" lang="ja">わたしは N1 に N2 を ＋ passive</span><span class="d">Algo mío (me robaron…)</span></li><li><span class="f" lang="ja">N が／は ＋ passive: おこなわれます · ゆしゅつされます</span><span class="d">Cosas: se celebra, se exporta</span></li><li><span class="f" lang="ja">N に よって ＋ passive (inventions, buildings, works)</span><span class="d">Hecho por…</span></li><li><span class="f" lang="ja">N から (you can&#x27;t see it any more) ／ N で (you still can) ＋ つくられます</span><span class="d">Hecho de…</span></li></ul>
-<p class="sub" style="margin:1.2em 0 .6em">Ejemplos</p><ul class="ej"><li><span class="ja" lang="ja">ぶちょうに ほめられました。</span><span class="ro">buchou ni homeraremashita.</span><span class="tr">El jefe me elogió.</span></li><li><span class="ja" lang="ja">ちかてつで さいふを とられました。</span><span class="ro">chikatetsu de saifu o toraremashita.</span><span class="tr">Me robaron la cartera en el metro.</span></li><li><span class="ja" lang="ja">オリンピックは 4ねんに 1かい おこなわれます。</span><span class="ro">Orinpikku wa yonen ni ikkai okonawaremasu.</span><span class="tr">Los Juegos Olímpicos se celebran cada cuatro años.</span></li><li><span class="ja" lang="ja">でんわは ベルに よって はつめいされました。</span><span class="ro">denwa wa Beru ni yotte hatsumei saremashita.</span><span class="tr">El teléfono lo inventó Bell.</span></li><li><span class="ja" lang="ja">ビールは むぎから つくられます。</span><span class="ro">biiru wa mugi kara tsukuraremasu.</span><span class="tr">La cerveza se hace con cebada.</span></li></ul>
+<ul class="pat"><li><span class="f" lang="ja">い-row → あ-row ＋ れます: ふみます → ふまれます · しかります → しかられます · 〜います → 〜われます: いいます → いわれます</span><span class="d">Pasiva, grupo I</span></li><li><span class="f" lang="ja">ます → られます: ほめます → ほめられます</span><span class="d">Pasiva, grupo II</span></li><li><span class="f" lang="ja">します → されます · きます → こられます</span><span class="d">Pasiva, grupo III</span></li><li><span class="f" lang="ja">わたしは N1 に ＋ passive</span><span class="d">Me lo hicieron a mí</span></li><li><span class="f" lang="ja">わたしは N1 に N2 を ＋ passive</span><span class="d">Algo mío (me robaron…)</span></li><li><span class="f" lang="ja">N が／は ＋ passive: おこなわれます · ゆしゅつされます</span><span class="d">Cosas: se celebra, se exporta</span></li><li><span class="f" lang="ja">N に よって ＋ passive (inventions, buildings, works)</span><span class="d">Hecho por…</span></li><li><span class="f" lang="ja">N から (you can&#x27;t see it any more) ／ N で (you still can) ＋ つくられます</span><span class="d">Hecho de…</span></li></ul>
+<p class="sub" style="margin:1.2em 0 .6em">Ejemplos</p><ul class="ej"><li><span class="ja" lang="ja">ぶちょうに ほめられました。</span><span class="ro">buchou ni homeraremashita.</span><span class="tr">El jefe me elogió.</span></li><li><span class="ja" lang="ja">ちかてつで さいふを とられました。</span><span class="ro">chikatetsu de saifu o toraremashita.</span><span class="tr">Me robaron la cartera en el metro.</span></li><li><span class="ja" lang="ja">オリンピックは 4ねんに 1かい おこなわれます。</span><span class="ro">Orinpikku wa yonen ni ikkai okonawaremasu.</span><span class="tr">Los Juegos Olímpicos se celebran cada cuatro años.</span></li><li><span class="ja" lang="ja">でんわは ベルに よって はつめいされました。</span><span class="ro">denwa wa Beru ni yotte hatsumei saremashita.</span><span class="tr">El teléfono lo inventó Bell.</span></li><li><span class="ja" lang="ja">ワインは ぶどうから つくられます。</span><span class="ro">wain wa budou kara tsukuraremasu.</span><span class="tr">El vino se hace con uva.</span></li></ul>
 <nav class="nav">
 <a href="/minna-no-nihongo/leccion-36/">← Lección 36</a>
 <a href="/minna-no-nihongo/">Todas las lecciones</a>
@@ -220,9 +243,9 @@ h3{margin:1.6em 0 .6em;font-size:1.15rem}
 </div></main>
 <footer>
   <div class="wrap narrow">
-    <p>Minna no Nihongo es una marca de 3A Corporation. Nihongo Sensei no está afiliada.</p>
-    <p>Nihongo Sensei es una ayuda de estudio independiente que sigue el orden de lecciones del libro; no contiene el libro.</p>
-    <p><a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a> · <a href="/support.html">Soporte</a></p>
+    <p>Nihongo Sensei es una app independiente. No está afiliada a 3A Corporation ni a los editores de Minna no Nihongo, y no reproduce contenido del libro: los ejercicios, ejemplos y explicaciones son de elaboración propia.</p>
+    <p>Minna no Nihongo es una marca de 3A Corporation y GENKI, una publicación de The Japan Times Publishing. Nihongo Sensei no está afiliada a ninguna de las dos editoriales.</p>
+    <p><a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos (Minna)</a> · <a href="/terms-genki.html">Términos (Genki)</a> · <a href="/support.html">Soporte</a></p>
   </div>
 </footer>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('.oir');if(!b)return;try{new Audio(b.dataset.src).play()}catch(x){}});</script>
