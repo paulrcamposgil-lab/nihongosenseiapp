@@ -202,6 +202,14 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
       font-size:.9rem;font-weight:700;text-decoration:none;white-space:nowrap;border:0}
 #bf .bf-a:hover,#bf .bf-a:focus-visible{background:#FFD24A;color:#111}
 </style>
+<style>.logo-name { font-size:1.3rem; font-weight:700; color:var(--t1); line-height:1.2; letter-spacing:-0.015em; }
+.ed-minna .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#B02D3A}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-minna .logo-ed{color:#E58E97}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-minna .logo-ed, :root[data-appearance$="-dark"] .ed-minna .logo-ed, :root[data-appearance="kaiju"] .ed-minna .logo-ed, :root[data-appearance="yugen"] .ed-minna .logo-ed{color:#E58E97}
+.ed-genki .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#1C2C54}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-genki .logo-ed{color:#8FA3D9}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-genki .logo-ed, :root[data-appearance$="-dark"] .ed-genki .logo-ed, :root[data-appearance="kaiju"] .ed-genki .logo-ed, :root[data-appearance="yugen"] .ed-genki .logo-ed{color:#8FA3D9}
+.mark .logo-name{text-align:left}.mark .ic-ed{width:28px;height:28px;border-radius:7px;display:block;flex-shrink:0}</style>
 </head>
 <body>
 <div class="bf" id="bf" role="region" aria-label="Black Friday">
@@ -215,8 +223,7 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
 <header>
   <div class="wrap hrow">
     <a class="mark" href="#top" aria-label="Nihongo Sensei">
-      <span class="tree" aria-hidden="true"><i class="ic-s"></i><i class="ic-a"></i><i class="ic-f"></i><i class="ic-k"></i><i class="ic-y"></i></span>
-      <span class="name">Nihongo Sensei</span>
+      <span class="tree" aria-hidden="true"><i class="ic-s"></i><i class="ic-a"></i><i class="ic-f"></i><i class="ic-k"></i><i class="ic-y"></i></span><div class="logo-name ed-minna">Nihongo Sensei<span class="logo-ed">MINNA</span></div>
     </a>
     <div class="tools">
       <nav class="libros" aria-label="Libros" style="display:inline-flex;align-items:center;gap:4px"><a class="nav-lec" href="/en/minna/" data-href-en="/en/minna/" data-href-es="/minna/" aria-current="true">Minna</a><span aria-hidden="true" style="color:var(--t3);font-size:.78rem">|</span><a class="nav-lec" href="/en/genki/" data-href-en="/en/genki/" data-href-es="/genki/">Genki</a></nav>
@@ -246,7 +253,7 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
     <p class="hero-sub rev-in" data-t="h1sub">Learn Japanese with Nihongo Sensei</p>
     <p class="lead rev-in" data-t="lead">The app that follows the order of your classes: the vocabulary from <em>that</em> lesson, not what an algorithm picked. 50 lessons: both Minna no Nihongo books, complete. And you type the answers.</p>
     <div class="cta rev-in">
-      <a class="btn btn-1" id="ctaDescarga" href="https://apps.apple.com/app/id6789333985" data-t="cta1">Try it free</a>
+      <a class="btn btn-1" id="ctaDescarga" href="https://apps.apple.com/app/id6789333985" data-ios="https://apps.apple.com/app/id6789333985" data-and="https://play.google.com/store/apps/details?id=com.nihongonosensei.app" data-t="cta1">Try it free</a>
       <a class="btn btn-2" href="/en/minna-no-nihongo/" data-href-en="/en/minna-no-nihongo/" data-href-es="/minna-no-nihongo/" data-t="ctaLec">Browse lessons</a>
     </div>
     <p class="cta-mini rev-in">
@@ -661,7 +668,7 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
   function pintaCapturas(){
     var tt = T[lang] || T.es, ap = aparienciaActual(), L = (lang === 'en' ? 'en' : 'es');
     document.querySelectorAll('.shots-row img[data-shot]').forEach(function(im){
-      var src = '/img/cap/' + ap + '-' + L + '-' + im.dataset.shot + '.webp';
+      var src = im.dataset.genki ? '/img/genki/' + L + '-' + im.dataset.shot + '.webp' : '/img/cap/' + ap + '-' + L + '-' + im.dataset.shot + '.webp';
       if(im.getAttribute('src') !== src) im.setAttribute('src', src);
       im.setAttribute('alt', tt[im.dataset.tAlt] || '');
     });
@@ -670,7 +677,7 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
   window.NS_SKIN_IMGS = function(ap){
     var L = (lang === 'en' ? 'en' : 'es');
     return [].map.call(document.querySelectorAll('.shots-row img[data-shot]'), function(im){
-      return { el: im, src: '/img/cap/' + ap + '-' + L + '-' + im.dataset.shot + '.webp' };
+      return { el: im, src: im.dataset.genki ? '/img/genki/' + L + '-' + im.dataset.shot + '.webp' : '/img/cap/' + ap + '-' + L + '-' + im.dataset.shot + '.webp' };
     });
   };
   function tagPiezas(){

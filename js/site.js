@@ -214,8 +214,9 @@
     var cta = document.getElementById('ctaDescarga');
     if(cta){
       var so = sistema();
-      if(so === 'android') cta.href = AND_URL;
-      else if(so === 'ios') cta.href = IOS_URL;
+      // (9-dic) las tiendas de ESTA página (en /genki/, las de Genki), si el botón las trae
+      if(so === 'android') cta.href = cta.getAttribute('data-and') || AND_URL;
+      else if(so === 'ios') cta.href = cta.getAttribute('data-ios') || IOS_URL;
       else cta.href = '#descargar';   // que elija él, con los dos badges delante
     }
   }catch(e){}

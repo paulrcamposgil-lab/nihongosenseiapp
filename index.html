@@ -28,7 +28,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=optional&amp;text=%20%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%B7%C2%BF%C3%A1%C3%A9%C3%B3%E2%80%93%E2%80%94%E2%80%99%E2%88%92" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=optional&amp;text=%20%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%B7%C2%BF%C3%A1%C3%A9%C3%B3%E2%80%93%E2%80%94%E2%80%99%E2%88%92"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=optional&amp;text=%20%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%B7%C2%BF%C3%A1%C3%A9%C3%B3%E2%80%93%E2%80%94%E2%80%99%E2%88%92%E5%85%88" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=optional&amp;text=%20%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%B7%C2%BF%C3%A1%C3%A9%C3%B3%E2%80%93%E2%80%94%E2%80%99%E2%88%92%E5%85%88"></noscript>
 <script>
 try{var s=localStorage.getItem("ns-skin");if(s)document.documentElement.setAttribute("data-appearance",s);
 var l=localStorage.getItem("ns-lang");if(l&&!document.documentElement.getAttribute("data-idioma"))document.documentElement.setAttribute("lang",l);}catch(e){}</script>
@@ -199,6 +199,15 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
       font-size:.9rem;font-weight:700;text-decoration:none;white-space:nowrap;border:0}
 #bf .bf-a:hover,#bf .bf-a:focus-visible{background:#FFD24A;color:#111}
 </style>
+<style>.logo-name { font-size:1.3rem; font-weight:700; color:var(--t1); line-height:1.2; letter-spacing:-0.015em; }
+.ed-minna .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#B02D3A}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-minna .logo-ed{color:#E58E97}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-minna .logo-ed, :root[data-appearance$="-dark"] .ed-minna .logo-ed, :root[data-appearance="kaiju"] .ed-minna .logo-ed, :root[data-appearance="yugen"] .ed-minna .logo-ed{color:#E58E97}
+.ed-genki .logo-ed{display:block;font-family:"New York",ui-serif,Georgia,serif;font-size:.62rem;font-weight:700;letter-spacing:.32em;line-height:1.2;margin-top:1px;color:#1C2C54}
+@media (prefers-color-scheme: dark){:root:not([data-appearance]):not([data-theme="light"]) .ed-genki .logo-ed{color:#8FA3D9}}
+:root[data-theme="dark"]:not([data-appearance]) .ed-genki .logo-ed, :root[data-appearance$="-dark"] .ed-genki .logo-ed, :root[data-appearance="kaiju"] .ed-genki .logo-ed, :root[data-appearance="yugen"] .ed-genki .logo-ed{color:#8FA3D9}
+.mark .logo-name{text-align:left}</style>
+<style>.mark .ic-casa{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;background:var(--pl);color:var(--bg);font-family:"Shippori Mincho",serif;font-weight:700;font-size:17px;line-height:1;flex-shrink:0}</style>
 </head>
 <body>
 <div class="bf" id="bf" role="region" aria-label="Black Friday">
@@ -212,8 +221,7 @@ section{padding:clamp(54px,8.5vw,100px) 0;border-top:1px solid var(--b);transiti
 <header>
   <div class="wrap hrow">
     <a class="mark" href="/" data-href-en="/en/" aria-label="Nihongo Sensei">
-      <span class="tree" aria-hidden="true"><i class="ic-s"></i><i class="ic-a"></i><i class="ic-f"></i><i class="ic-k"></i><i class="ic-y"></i></span>
-      <span class="name">Nihongo Sensei</span>
+      <span class="ic-casa" aria-hidden="true">先</span><div class="logo-name">Nihongo Sensei</div>
     </a>
     <div class="tools">
       <nav class="libros" aria-label="Libros" style="display:inline-flex;align-items:center;gap:4px"><a class="nav-lec" href="/minna/" data-href-en="/en/minna/">Minna</a><span aria-hidden="true" style="color:var(--t3);font-size:.78rem">|</span><a class="nav-lec" href="/genki/" data-href-en="/en/genki/">Genki</a></nav>
