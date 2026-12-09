@@ -16,8 +16,10 @@ EN · The site has one page per lesson of Minna no Nihongo (1–50, 50 lessons),
 
 ## Las apps · The apps
 
-- [Portada (español)](https://nihongosenseiapp.com/)
-- [Home (English)](https://nihongosenseiapp.com/en/)
+- [Portada: elige tu libro (español)](https://nihongosenseiapp.com/)
+- [Home: pick your book (English)](https://nihongosenseiapp.com/en/)
+- [Nihongo Sensei: Minna (español)](https://nihongosenseiapp.com/minna/)
+- [Nihongo Sensei: Minna (English)](https://nihongosenseiapp.com/en/minna/)
 - [App Store · Minna](https://apps.apple.com/app/id6789333985)
 - [Google Play · Minna](https://play.google.com/store/apps/details?id=com.nihongonosensei.app)
 - [App Store · Genki](https://apps.apple.com/app/id6833520626)
