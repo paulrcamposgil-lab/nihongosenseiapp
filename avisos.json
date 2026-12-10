@@ -1,7 +1,7 @@
 {
   "prueba5": {
-    "minna": false,
-    "genki": false
+    "minna": true,
+    "genki": true
   },
   "codigos": {
     "KIRA": {
