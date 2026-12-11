@@ -68,6 +68,9 @@ html.js .elige{display:block}
 @media(min-width:720px){.tiendas{grid-template-columns:1fr 1fr}html.elegido .tiendas{grid-template-columns:1fr}}
 .app{background:var(--card);border:1px solid var(--b);border-radius:18px;padding:18px 20px 20px;transition:background-color .5s ease,border-color .5s ease}
 .app[hidden]{display:none}
+/* (11-dic, Paul) con JS, las tiendas solo tras elegir libro; sin JS se ven las dos tarjetas */
+html.js:not(.elegido) .tiendas{display:none}
+html.elegido .tiendas{margin-top:1.4em}
 .app h2{font-family:'Zen Kaku Gothic New',sans-serif;font-size:1.02rem;font-weight:700;letter-spacing:0;margin:0 0 .8em;color:var(--t1)}
 .app .cta{display:flex;flex-wrap:wrap;gap:11px}
 /* la tienda del aparato que mira, rellena; la otra se queda, pero en contorno */
