@@ -12,6 +12,30 @@
   },
   "avisos": [
     {
+      "id": "jlpt_n5_muestra",
+      "app": "todas",
+      "para": "todos",
+      "desde": "2026-12-12T00:00+01:00",
+      "hasta": "2027-12-31T23:59+01:00",
+      "etiqueta": {
+        "es": "JLPT N5",
+        "en": "JLPT N5"
+      },
+      "titulo": {
+        "es": "Nuevo en el Dojo: simulacros del JLPT N5",
+        "en": "New in the Dojo: JLPT N5 mock tests"
+      },
+      "texto": {
+        "es": "Prueba ya las 19 preguntas de muestra y comprueba tu nivel.",
+        "en": "Try the 19 sample questions now and check your level."
+      },
+      "boton": {
+        "es": "Probar ahora",
+        "en": "Try it now"
+      },
+      "accion": "abrir:dojo"
+    },
+    {
       "id": "bf26_a",
       "app": "minna",
       "para": "sin_dojo",
