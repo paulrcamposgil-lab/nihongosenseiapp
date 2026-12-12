@@ -12,7 +12,7 @@
   },
   "avisos": [
     {
-      "id": "jlpt_n5_muestra",
+      "id": "jlpt_n5_android",
       "app": "todas",
       "para": "todos",
       "desde": "2026-12-12T00:00+01:00",
@@ -22,12 +22,12 @@
         "en": "JLPT N5"
       },
       "titulo": {
-        "es": "Nuevo en el Dojo: simulacros del JLPT N5",
-        "en": "New in the Dojo: JLPT N5 mock tests"
+        "es": "Nuevo: simulacros del JLPT N5",
+        "en": "New: JLPT N5 mock tests"
       },
       "texto": {
-        "es": "Prueba ya las 19 preguntas de muestra y comprueba tu nivel.",
-        "en": "Try the 19 sample questions now and check your level."
+        "es": "Ya disponibles en Android y muy pronto en iPhone. Mientras tanto, prueba las 19 preguntas de muestra.",
+        "en": "Available now on Android and coming very soon to iPhone. Meanwhile, try the 19 sample questions."
       },
       "boton": {
         "es": "Probar ahora",
