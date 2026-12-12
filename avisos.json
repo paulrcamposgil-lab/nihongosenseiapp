@@ -12,7 +12,7 @@
   },
   "avisos": [
     {
-      "id": "jlpt_n5_android",
+      "id": "jlpt_n5_android2",
       "app": "todas",
       "para": "todos",
       "desde": "2026-12-12T00:00+01:00",
@@ -26,8 +26,8 @@
         "en": "New: JLPT N5 mock tests"
       },
       "texto": {
-        "es": "Ya disponibles en Android y muy pronto en iPhone. Mientras tanto, prueba las 19 preguntas de muestra.",
-        "en": "Available now on Android and coming very soon to iPhone. Meanwhile, try the 19 sample questions."
+        "es": "Prueba gratis 19 preguntas. Los exámenes completos ya están disponibles en Android y muy pronto en iPhone.",
+        "en": "Try 19 questions for free. The full exams are available now on Android and coming very soon to iPhone."
       },
       "boton": {
         "es": "Probar ahora",
