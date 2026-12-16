@@ -9,11 +9,15 @@
   // (20-nov) las campañas de pago con su fila propia: si utm_campaign está en la lista, cuenta como campaña
   // (bf_es_mx, bf_en: Black Friday en Instagram) y no se mezcla con el instagram orgánico.
   var CAMPANAS = ['bf_es_mx', 'bf_en'];
-  var canal = 'directo', ref = '', tz = '';
+  // (16-dic) y la CAMPAÑA aparte, en `k`: cada anuncio con su nombre (utm_campaign), sin lista que mantener aquí
+  // (el servidor solo admite la forma: minúsculas, cifras, «-» y «_»). Si llega de /app en ordenador, viene como k.
+  var canal = 'directo', camp = '', ref = '', tz = '';
   try {
     var q = new URLSearchParams(location.search), s = q.get('utm_source'), c = q.get('utm_campaign');
     if (c && CAMPANAS.indexOf(c) !== -1) canal = c;
     else if (s && CANALES.indexOf(s) !== -1) canal = s;
+    var k = (q.get('k') || c || '').toLowerCase();
+    if (/^[a-z0-9_-]{1,40}$/.test(k)) camp = k;
   } catch (e) {}
   try { if (document.referrer) ref = new URL(document.referrer).hostname; } catch (e) {}
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
@@ -22,7 +26,7 @@
 
   function manda(o) {
     try {
-      o.o = canal; o.p = pag; o.r = ref;
+      o.o = canal; o.p = pag; o.r = ref; if (camp) o.k = camp;
       var b = JSON.stringify(o);
       if (navigator.sendBeacon && navigator.sendBeacon(M, b)) return;
       fetch(M, { method: 'POST', body: b, keepalive: true, mode: 'no-cors' });

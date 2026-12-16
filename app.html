@@ -28,10 +28,11 @@
   var AND_URL = 'https://play.google.com/store/apps/details?id=com.nihongonosensei.app';
   var METRICAS = 'https://nihongo-sensei-metricas.nihongosenseiapp.deno.net/m';
   var PT = '';
-  var c = 'directo';
+  var c = 'directo', k = '';
   try {
-    var q = new URLSearchParams(location.search).get('c');
+    var qs = new URLSearchParams(location.search), q = qs.get('c'), qk = qs.get('k');
     if (q && /^[a-z0-9_-]{1,40}$/i.test(q)) c = q.toLowerCase();
+    if (qk && /^[a-z0-9_-]{1,40}$/i.test(qk)) k = qk.toLowerCase();
   } catch (e) {}
   function sistema() {
     try {
@@ -50,20 +51,20 @@
   function marca(evento) {
     try {
       var r = ''; try { if (document.referrer) r = new URL(document.referrer).hostname; } catch (x) {}
-      var cuerpo = JSON.stringify({ e: evento, o: c, p: '/app', r: r });
+      var cuerpo = JSON.stringify({ e: evento, o: c, p: '/app', r: r, k: k || undefined });
       if (navigator.sendBeacon && navigator.sendBeacon(METRICAS, cuerpo)) return;
       fetch(METRICAS, { method: 'POST', body: cuerpo, keepalive: true, mode: 'no-cors' });
     } catch (e) {}
   }
   var so = sistema(), destino;
   if (so === 'ios') {
-    destino = IOS_URL + (PT ? '?pt=' + encodeURIComponent(PT) + '&ct=' + encodeURIComponent(c) + '&mt=8' : '');
+    destino = IOS_URL + (PT ? '?pt=' + encodeURIComponent(PT) + '&ct=' + encodeURIComponent(k || c) + '&mt=8' : '');
     marca('ios');
   } else if (so === 'android') {
-    destino = AND_URL + '&referrer=utm_source%3Dmeta%26utm_campaign%3D' + encodeURIComponent(c);
+    destino = AND_URL + '&referrer=utm_source%3Dmeta%26utm_campaign%3D' + encodeURIComponent(k || c);
     marca('android');
   } else {
-    destino = '/?utm_source=' + encodeURIComponent(c);
+    destino = '/?utm_source=' + encodeURIComponent(c) + (k ? '&k=' + encodeURIComponent(k) : '');
   }
   location.replace(destino);
 })();
