@@ -168,7 +168,8 @@
         "es": "Hasta el 28 de diciembre",
         "en": "Until December 28"
       },
-      "accion": "comprar_vida"
+      "accion": "comprar_vida",
+      "descuento": 50
     },
     {
       "id": "genki26_lanz2_b",
@@ -201,7 +202,8 @@
         "es": "Termina el 28 de diciembre",
         "en": "Ends December 28"
       },
-      "accion": "comprar_vida"
+      "accion": "comprar_vida",
+      "descuento": 50
     },
     {
       "id": "genki26_lanz2_c",
@@ -234,7 +236,8 @@
         "es": "Solo hoy",
         "en": "Today only"
       },
-      "accion": "comprar_vida"
+      "accion": "comprar_vida",
+      "descuento": 50
     },
     {
       "id": "valora26_minna",
