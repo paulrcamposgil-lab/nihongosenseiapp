@@ -6,7 +6,7 @@
   "codigos": {
     "KIRA": {
       "desde": "2026-11-26T00:00+01:00",
-      "hasta": null,
+      "hasta": "2026-12-19T12:00+01:00",
       "escuela": "Kira-Teachings"
     }
   },
@@ -138,7 +138,7 @@
       "accion": "comprar_vida"
     },
     {
-      "id": "genki26_lanz_a",
+      "id": "genki26_lanz2_a",
       "app": "genki",
       "para": "sin_dojo",
       "desde": "2026-11-28T00:00+01:00",
@@ -160,7 +160,6 @@
         "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Un solo pago, para siempre.",
         "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Pay once, forever."
       },
-      "descuento": 50,
       "boton": {
         "es": "Lo quiero",
         "en": "I want it"
@@ -172,7 +171,7 @@
       "accion": "comprar_vida"
     },
     {
-      "id": "genki26_lanz_b",
+      "id": "genki26_lanz2_b",
       "app": "genki",
       "para": "sin_dojo",
       "desde": "2026-12-26T00:00+01:00",
@@ -194,7 +193,6 @@
         "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Un solo pago, para siempre.",
         "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Pay once, forever."
       },
-      "descuento": 50,
       "boton": {
         "es": "Lo quiero",
         "en": "I want it"
@@ -206,7 +204,7 @@
       "accion": "comprar_vida"
     },
     {
-      "id": "genki26_lanz_c",
+      "id": "genki26_lanz2_c",
       "app": "genki",
       "para": "sin_dojo",
       "desde": "2026-12-28T00:00+01:00",
@@ -228,7 +226,6 @@
         "es": "Los ejercicios de cada lección de Genki · ganchos de aprendizaje · clases con historia. Mañana vuelve a su precio.",
         "en": "Exercises for every Genki lesson · learning hooks · story-based lessons. Tomorrow it goes back to full price."
       },
-      "descuento": 50,
       "boton": {
         "es": "Lo quiero",
         "en": "I want it"
