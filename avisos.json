@@ -12,6 +12,62 @@
   },
   "avisos": [
     {
+      "id": "senseiai_40",
+      "app": "minna",
+      "para": "todos",
+      "desde": "2026-12-23T00:00+01:00",
+      "hasta": "2027-01-11T23:59+01:00",
+      "etiqueta": {
+        "es": "NUEVO · SENSEIAI",
+        "en": "NEW · SENSEIAI"
+      },
+      "titulo": {
+        "es": "✦ SenseiAI: tu sensei que te explica cada error",
+        "en": "✦ SenseiAI: your sensei explains every mistake"
+      },
+      "texto": {
+        "es": "Incluido en el Dojo, sin coste extra. Funciona sin conexión, en tu teléfono.",
+        "en": "Included in the Dojo at no extra cost. Works offline, on your phone."
+      },
+      "boton": {
+        "es": "Ver SenseiAI",
+        "en": "See SenseiAI"
+      },
+      "accion": "abrir:senseiai"
+    },
+    {
+      "id": "dojo_2999_hasta_11ene",
+      "app": "minna",
+      "para": "sin_dojo",
+      "desde": "2026-12-23T00:00+01:00",
+      "hasta": "2027-01-11T23:59+01:00",
+      "etiqueta": {
+        "es": "DOJO + SENSEIAI",
+        "en": "DOJO + SENSEIAI"
+      },
+      "grande": {
+        "es": "{precio_vida}",
+        "en": "{precio_vida}"
+      },
+      "titulo": {
+        "es": "El Dojo para siempre, con SenseiAI",
+        "en": "The Dojo forever, with SenseiAI"
+      },
+      "texto": {
+        "es": "Un solo pago. Deberes, simulacros JLPT y SenseiAI incluidos.",
+        "en": "One payment. Homework, JLPT mock tests and SenseiAI included."
+      },
+      "fin": {
+        "es": "Hasta el 11 de enero",
+        "en": "Until 11 January"
+      },
+      "boton": {
+        "es": "Desbloquear",
+        "en": "Unlock"
+      },
+      "accion": "comprar_vida"
+    },
+    {
       "id": "jlpt_n5_minna",
       "app": "minna",
       "para": "todos",
