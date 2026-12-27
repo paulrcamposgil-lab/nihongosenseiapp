@@ -12,6 +12,30 @@
   },
   "avisos": [
     {
+      "id": "senseiai_402_minna",
+      "app": "minna",
+      "para": "todos",
+      "desde": "2026-12-27T00:00+01:00",
+      "hasta": "2027-01-31T23:59+01:00",
+      "etiqueta": {
+        "es": "SenseiAI",
+        "en": "SenseiAI"
+      },
+      "titulo": {
+        "es": "Nuevo: SenseiAI",
+        "en": "New: SenseiAI"
+      },
+      "texto": {
+        "es": "Te explica tus errores en el Dojo, sin conexión.",
+        "en": "Explains your mistakes in the Dojo, offline."
+      },
+      "boton": {
+        "es": "Probar ahora",
+        "en": "Try it now"
+      },
+      "accion": "abrir:dojo"
+    },
+    {
       "id": "dojo_2999_hasta_11ene",
       "app": "minna",
       "para": "sin_dojo",
