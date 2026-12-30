@@ -13,3 +13,7 @@ a{color:var(--felt)}
 .lang{font-size:14px;color:var(--muted)}
 .lema{font-weight:700}
 small{color:var(--muted)}
+.tiendas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+.tiendas a{display:block;line-height:0}
+.tiendas .ios img{height:44px}
+.tiendas .and img{height:65px;margin:-10px 0}

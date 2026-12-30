@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tranca y Cuenta · Capicúa digital</title>
+<link rel="icon" href="/tranca/logo.webp">
+<style>
+  :root { --fondo: #F4F7F5; --tinta: #14201A; --suave: #5B6B62; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #0E1511; --tinta: #E6EDE8; --suave: #93A39A; } }
+  html, body { margin: 0; min-height: 100%; background: var(--fondo); color: var(--tinta);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .caja { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 14px; padding: 24px 16px; box-sizing: border-box; text-align: center; }
+  .caja img.logo { width: 112px; height: 112px; border-radius: 24px; }
+  h1 { margin: 6px 0 0; font-size: 26px; }
+  h1 span { font-weight: 400; color: var(--suave); }
+  .lema { margin: 0; color: var(--suave); }
+  .tiendas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; margin-top: 10px; }
+  .tiendas a { display: block; line-height: 0; }
+  .tiendas .ios img { height: 48px; }
+  .tiendas .and img { height: 71px; margin: -11px 0; }
+</style>
+</head>
+<body>
+<div class="caja">
+  <img class="logo" src="/tranca/logo.webp" alt="Tranca y Cuenta">
+  <h1>Tranca y Cuenta <span>· Capicúa digital</span></h1>
+  <p class="lema" id="lema">Siempre gratis. Siempre sin anuncios.</p>
+  <div class="tiendas">
+    <a class="ios" id="ios" href="https://apps.apple.com/app/tranca-y-cuenta/id6824581666"><img id="ios-img"
+      src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-es"
+      alt="Descárgalo en el App Store"></a>
+    <a class="and" id="and" href="https://play.google.com/store/apps/details?id=com.trancaycuenta.app"><img id="and-img"
+      src="https://play.google.com/intl/es/badges/static/images/badges/es_badge_web_generic.png"
+      alt="Disponible en Google Play"></a>
+  </div>
+</div>
+<script>
+(function () {
+  var IOS_URL = 'https://apps.apple.com/app/tranca-y-cuenta/id6824581666';
+  var AND_URL = 'https://play.google.com/store/apps/details?id=com.trancaycuenta.app';
+  var METRICAS = 'https://nihongo-sensei-metricas.nihongosenseiapp.deno.net/m';
+  var c = 'directo', k = '';
+  try {
+    var qs = new URLSearchParams(location.search), q = qs.get('c'), qk = qs.get('k');
+    if (q && /^[a-z0-9_-]{1,40}$/i.test(q)) c = q.toLowerCase();
+    if (qk && /^[a-z0-9_-]{1,40}$/i.test(qk)) k = qk.toLowerCase();
+  } catch (e) {}
+  function sistema() {
+    try {
+      var p = navigator.userAgentData && navigator.userAgentData.platform;
+      if (p) {
+        if (/android/i.test(p)) return 'android';
+        if (/ios|iphone|ipad/i.test(p)) return 'ios';
+      }
+    } catch (e) {}
+    var ua = navigator.userAgent || '';
+    if (/Android/i.test(ua)) return 'android';
+    if (/iPad|iPhone|iPod/.test(ua)) return 'ios';
+    if (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) return 'ios';
+    return null;
+  }
+  // Mismo contador que /app de Nihongo, pero con p:'/tranca/app': el servidor lo guarda aparte (GET /tranca).
+  // Solo se cuenta si el servidor ya sabe guardar Tranca aparte (GET /tranca/ok = 204). Uno viejo da 404 y no se
+  // manda nada: así estas visitas nunca se suman a las de Nihongo.
+  var listo;
+  try {
+    var ctl = window.AbortController ? new AbortController() : null;
+    if (ctl) setTimeout(function () { ctl.abort(); }, 800);
+    listo = fetch(METRICAS.replace(/\/m$/, '/tranca/ok'), { cache: 'no-store', signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { return r.status === 204; }, function () { return false; });
+  } catch (e) { listo = Promise.resolve(false); }
+  function marca(evento) { return listo.then(function (ok) { if (ok) envia(evento); }); }
+  function envia(evento) {
+    try {
+      var r = ''; try { if (document.referrer) r = new URL(document.referrer).hostname; } catch (x) {}
+      var cuerpo = JSON.stringify({ e: evento, o: c, p: '/tranca/app', r: r, k: k || undefined });
+      if (navigator.sendBeacon && navigator.sendBeacon(METRICAS, cuerpo)) return;
+      fetch(METRICAS, { method: 'POST', body: cuerpo, keepalive: true, mode: 'no-cors' });
+    } catch (e) {}
+  }
+  var andDestino = AND_URL + '&referrer=' + encodeURIComponent('utm_source=' + c + '&utm_campaign=' + (k || c));
+  var so = sistema();
+  if (so) {
+    var ido = false, ve = function () { if (!ido) { ido = true; location.replace(so === 'ios' ? IOS_URL : andDestino); } };
+    marca('visit').then(function () { return marca(so); }).then(ve, ve);
+    setTimeout(ve, 900);
+    return;
+  }
+  marca('visit');
+
+  // Ordenador: la página, en el idioma del navegador.
+  var en = !/^es\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || 'es');
+  if (en) {
+    document.documentElement.lang = 'en';
+    document.title = 'Tranca y Cuenta · Your domino scorekeeper';
+    document.getElementById('lema').textContent = 'Always free. Always ad-free.';
+    var i = document.getElementById('ios-img');
+    i.src = 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us';
+    i.alt = 'Download on the App Store';
+    var a = document.getElementById('and-img');
+    a.src = 'https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png';
+    a.alt = 'Get it on Google Play';
+  }
+  document.getElementById('and').href = andDestino;
+  document.getElementById('ios').addEventListener('click', function () { marca('ios'); });
+  document.getElementById('and').addEventListener('click', function () { marca('android'); });
+})();
+</script>
+</body>
+</html>

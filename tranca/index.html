@@ -17,6 +17,7 @@
     <h1>Apunta tus partidas de dominó 2 contra 2</h1>
     <p>Sienta a los cuatro, toca la pareja que gana cada mano y la app lleva la cuenta hasta la meta.</p>
     <p class="lema">Siempre gratis. Siempre sin anuncios.</p>
+    <p class="tiendas"><a class="ios" href="https://apps.apple.com/app/tranca-y-cuenta/id6824581666"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-es" alt="Descárgalo en el App Store"></a><a class="and" href="https://play.google.com/store/apps/details?id=com.trancaycuenta.app"><img src="https://play.google.com/intl/es/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play"></a></p>
     <h2>Soporte</h2>
     <p>¿Dudas, fallos o ideas? Escríbeme a <a href="mailto:support@nihongosenseiapp.com">support@nihongosenseiapp.com</a>.</p>
     <p><a href="privacidad/">Política de privacidad</a></p>
@@ -28,11 +29,29 @@
     <h1>Keep score of your 2-vs-2 domino games</h1>
     <p>Seat the four players, tap the team that wins each hand and the app keeps the count up to the target.</p>
     <p class="lema">Always free. Always ad-free.</p>
+    <p class="tiendas"><a class="ios" href="https://apps.apple.com/app/tranca-y-cuenta/id6824581666"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a><a class="and" href="https://play.google.com/store/apps/details?id=com.trancaycuenta.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a></p>
     <h2>Support</h2>
     <p>Questions, bugs or ideas? Email me at <a href="mailto:support@nihongosenseiapp.com">support@nihongosenseiapp.com</a>.</p>
     <p><a href="privacidad/#en">Privacy Policy</a></p>
   </section>
   <p><small>© 2026 Paul Campos Gil</small></p>
 </main>
+<script>
+// Visitas y clics a las tiendas, al contador de Deno (el servidor guarda lo de /tranca/ aparte de Nihongo).
+(function () {
+  var M = 'https://nihongo-sensei-metricas.nihongosenseiapp.deno.net/m', c = 'directo', k = '';
+  try { var q = new URLSearchParams(location.search), o = q.get('c') || q.get('utm_source'), kk = q.get('k') || q.get('utm_campaign');
+    if (o && /^[a-z0-9_-]{1,40}$/i.test(o)) c = o.toLowerCase(); if (kk && /^[a-z0-9_-]{1,40}$/i.test(kk)) k = kk.toLowerCase(); } catch (e) {}
+  // Solo si el servidor ya guarda Tranca aparte (GET /tranca/ok = 204); si no, no se manda nada.
+  var listo; try { listo = fetch(M.replace(/\/m$/, '/tranca/ok'), { cache: 'no-store' }).then(function (r) { return r.status === 204; }, function () { return false; }); } catch (e) { listo = Promise.resolve(false); }
+  function marca(e) { listo.then(function (ok) { if (ok) envia(e); }); }
+  function envia(e) { try { var r = ''; try { if (document.referrer) r = new URL(document.referrer).hostname; } catch (x) {}
+    var b = JSON.stringify({ e: e, o: c, p: '/tranca/', r: r, k: k || undefined });
+    if (!(navigator.sendBeacon && navigator.sendBeacon(M, b))) fetch(M, { method: 'POST', body: b, keepalive: true, mode: 'no-cors' }); } catch (e) {} }
+  marca('visit');
+  document.querySelectorAll('.tiendas .ios').forEach(function (a) { a.addEventListener('click', function () { marca('ios'); }); });
+  document.querySelectorAll('.tiendas .and').forEach(function (a) { a.addEventListener('click', function () { marca('android'); }); });
+})();
+</script>
 </body>
 </html>
